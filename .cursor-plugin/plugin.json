@@ -1,0 +1,34 @@
+{
+  "name": "postpath",
+  "displayName": "PostPath",
+  "version": "1.0.0",
+  "description": "Draft social posts with your AI, review them in PostPath's approval queue, and queue approved posts for the right brand.",
+  "author": {
+    "name": "Pancis Financial Consulting LLC (PostPath)",
+    "email": "evan@1ststep.ai"
+  },
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "homepage": "https://postpath.dev",
+  "repository": "https://github.com/1ststepai/postpath-plugin",
+  "keywords": [
+    "social media",
+    "drafts",
+    "approval queue",
+    "multi-brand",
+    "Facebook Pages",
+    "Instagram",
+    "YouTube",
+    "scheduling",
+    "content review",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "social media",
+    "content",
+    "mcp",
+    "approval"
+  ],
+  "mcpServers": "./mcp.json"
+}
