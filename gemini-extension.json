@@ -1,0 +1,10 @@
+{
+  "name": "postpath",
+  "version": "1.1.0",
+  "description": "Draft social posts with your AI, review them in PostPath's approval queue, and queue approved posts for the right brand.",
+  "mcpServers": {
+    "postpath": {
+      "httpUrl": "https://mcp.postpath.dev/mcp"
+    }
+  }
+}

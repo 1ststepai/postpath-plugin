@@ -2,7 +2,7 @@
   "mcpServers": {
     "postpath": {
       "type": "http",
-      "url": "https://postpath-mcp.1ststep.ai/mcp"
+      "url": "https://mcp.postpath.dev/mcp"
     }
   }
 }
